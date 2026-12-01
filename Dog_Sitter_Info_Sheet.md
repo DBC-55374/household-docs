@@ -46,6 +46,8 @@ We should have good cell service or Wi-Fi wherever we are. Feel free to text or 
 
 The dogs sleep in their kennels, eat in their kennels, and are kenneled whenever you leave the house.
 
+> **Kennel time:** Just so we're on the same page, the kennels are for overnight and for whenever you're out of the house. When you're home, the dogs love being out and hanging around with you.
+
 - **Daphne** is in the kennel closest to the door.
 - **Matilda** is in the kennel closest to the TV stand.
 - **Ernie** is in the larger crate closer to the bathroom door.
@@ -73,15 +75,22 @@ When you head out, ask Alexa to play some background music for them:
 
 ### Outside & Potty
 
-- **Door rules:** Dogs go out only through the **patio door** for potty breaks. Dogs only go out the **main garage door** for walks. Dogs **never** go out the front door.
+> **Porch construction:** There are people working in the porch.
+>
+> - During the day, when they're working, please take the dogs out through the **garage** and have them potty on the **side of the house by the 3rd garage stall**.
+> - Please check the fence gates when the workers leave to make sure they are **closed and latched**. Occasionally, they forget.
+> - While we still have furniture and construction materials in the yard, it's best to **always have the dogs on leashes or lead lines** when you let them out.
+
+- **Door rules:** Dogs go out only through the **patio door** for potty breaks (except while the porch workers are there; see above). Dogs only go out the **main garage door** for walks. Dogs **never** go out the front door.
 - The yard is fenced, but we're still working on keeping everyone from testing the fence line. Please put their collars on and attach the lines before letting them out — it also makes it easier to get them back inside if they're not feeling cooperative.
 - Poop bags are on the kitchen island or in the basket on the porch. Toss used bags in the bucket in the backyard; add the bucket contents to the garbage can on trash day.
-- The dogs usually get a midday potty break as well. They can go 5–6 hours if needed, but a midday break is appreciated.
+- The dogs usually get a midday potty break as well. If you're out for a longer stretch, they can manage up to 5–6 hours in their kennels, but a midday break is much appreciated.
 - All three dogs enjoy ice cubes when they get back from outside.
 
-### Ernie's Walk (Summer Only)
+> **Lawn Service (Wednesdays in summer):** Please make sure the lead lines are not out in the yard before they arrive. Check Wednesday afternoon to confirm the service latched the gates when they left.
 
-- **Walks are a summer thing only — no walks in winter.**
+### Ernie's Walk
+
 - **Ernie goes for his walk before breakfast.** He usually poops twice on his walk.
 - Ernie walks only around our immediate neighborhood. Routes to other neighborhoods have long grass, and some dogs have gotten ticks — please avoid those routes.
 - Ernie loves a walk if the weather isn't too hot or cold — totally optional! Because of their heavy double coats, please do not walk them once the temperature reaches **70°F or above.**
@@ -91,6 +100,10 @@ When you head out, ask Alexa to play some background music for them:
 - **Matilda** gets a little stressed during thunderstorms. Usually pretty minor — only becomes an issue if a storm is very close or loud. She can also get a bit cranky about people touching her backside — just a heads-up.
 - **Ernie** is still puppy enough that he chews on things — keep an eye on him. He's been going after the furniture covers and the furniture itself.
 - The plastic gates are used to close off the den and office — the dogs don't need to be in there. Use the other gate to close off the bedroom when you're not in it. The house is designed to have its doors open — that's why we use plastic gates for dog control rather than just shutting doors.
+
+# Other Stuff
+
+> **Return Date:** We expect to be home the evening of Tuesday, December 8.
 
 ## Wi-Fi
 
@@ -124,16 +137,6 @@ The thermostat runs on a normal schedule (wake-up, daytime, evening, overnight).
 |----------------------|-----------------------------------------------------------------------------------------------------------------|
 | **Garbage day**      | **Friday.** Put the can out Thursday evening.                                                                   |
 | **Recycling pickup** | Friday, Dec 4. Boxes, cans, and similar items — same procedure as garbage. No need to worry about it otherwise. |
-
-## Outdoor Maintenance
-
-### Summer
-
-> **Lawn service (Wednesdays):** Please make sure the lead lines are not out in the yard before they arrive. Check Wednesday afternoon to confirm the service latched the gates when they left.
-
-### Winter
-
-> **Snow removal:** The HOA's contractor plows the driveway and shovels the walks after any snowfall of 1 inch or more — usually by 6 AM. **Don't leave a car parked in the driveway** or it won't get plowed, and shovel the 6 feet in front of the garage door if it's needed.
 
 ## Kitchen Snacks
 

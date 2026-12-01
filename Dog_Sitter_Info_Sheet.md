@@ -83,27 +83,15 @@ When you head out, ask Alexa to play some background music for them:
 
 - **Door rules:** Dogs go out only through the **patio door** for potty breaks (except while the porch workers are there; see above). Dogs only go out the **main garage door** for walks. Dogs **never** go out the front door.
 - The yard is fenced, but we're still working on keeping everyone from testing the fence line. Please put their collars on and attach the lines before letting them out — it also makes it easier to get them back inside if they're not feeling cooperative.
-- Poop bags are on the kitchen island or in the basket on the porch. Toss used bags in the bucket in the backyard; add the bucket contents to the garbage can on trash day.
+- Poop bags are on the kitchen island. Toss used bags in the bucket in the backyard; add the bucket contents to the garbage can on trash day.
 - The dogs usually get a midday potty break as well. If you're out for a longer stretch, they can manage up to 5–6 hours in their kennels, but a midday break is much appreciated.
 - All three dogs enjoy ice cubes when they get back from outside.
-
-> **Lawn Service (Wednesdays in summer):** Please make sure the lead lines are not out in the yard before they arrive. Check Wednesday afternoon to confirm the service latched the gates when they left.
-
-### Ernie's Walk
-
-- **Ernie goes for his walk before breakfast.** He usually poops twice on his walk.
-- Ernie walks only around our immediate neighborhood. Routes to other neighborhoods have long grass, and some dogs have gotten ticks — please avoid those routes.
-- Ernie loves a walk if the weather isn't too hot or cold — totally optional! Because of their heavy double coats, please do not walk them once the temperature reaches **70°F or above.**
 
 ### Personalities & Heads-Up
 
 - **Matilda** gets a little stressed during thunderstorms. Usually pretty minor — only becomes an issue if a storm is very close or loud. She can also get a bit cranky about people touching her backside — just a heads-up.
-- **Ernie** is still puppy enough that he chews on things — keep an eye on him. He's been going after the furniture covers and the furniture itself.
+- **Ernie** is still puppy enough that he chews on things — keep an eye on him. Watch for the tree and decorations that might have fallen on the floor.
 - The plastic gates are used to close off the den and office — the dogs don't need to be in there. Use the other gate to close off the bedroom when you're not in it. The house is designed to have its doors open — that's why we use plastic gates for dog control rather than just shutting doors.
-
-# Other Stuff
-
-> **Return Date:** We expect to be home the evening of Tuesday, December 8.
 
 ## Wi-Fi
 
@@ -122,21 +110,13 @@ Light commands (music commands for the dogs are in the Kennels section above):
 | "Alexa, turn on/off Living Room"     | Living room lights |
 | "Alexa, turn on/off Bedroom"         | Bedroom lights     |
 
-## Mail
-
-- Mailbox **#10**. The mailbox key is on top of the shelf directly underneath the alarm panel.
-- We'll leave a box for mail in the office — you can drop it there.
-
 ## Thermostat
 
 The thermostat runs on a normal schedule (wake-up, daytime, evening, overnight). Feel free to adjust it however you like.
 
-## Garbage & Recycling
+## Outdoor Maintenance
 
-| Type                 | Details                                                                                                         |
-|----------------------|-----------------------------------------------------------------------------------------------------------------|
-| **Garbage day**      | **Friday.** Put the can out Thursday evening.                                                                   |
-| **Recycling pickup** | Friday, Dec 4. Boxes, cans, and similar items — same procedure as garbage. No need to worry about it otherwise. |
+**Snow removal:** The HOA's contractor plows the driveway and shovels the walks after any snowfall of 1 inch or more — usually by 6 AM. Don't leave a car parked in the driveway or it won't get plowed, and shovel the 6 feet in front of the garage door if it's needed.
 
 ## Kitchen Snacks
 

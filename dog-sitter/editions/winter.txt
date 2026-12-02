@@ -8,6 +8,7 @@ kennels
 feeding
 outside-potty
 porch-construction   # temporary: remove when the porch is done
+visitors
 personalities
 holiday              # Thanksgiving through New Year
 # return-date        # already on the binder cover

@@ -8,6 +8,7 @@ kennels
 feeding
 outside-potty
 ernies-walk
+visitors
 personalities
 # return-date        # already on the binder cover
 wifi

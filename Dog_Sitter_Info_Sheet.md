@@ -90,10 +90,15 @@ When you head out, ask Alexa to play some background music for them:
 - The dogs usually get a midday potty break as well. If you're out for a longer stretch, they can manage up to 5–6 hours in their kennels, but a midday break is much appreciated.
 - All three dogs enjoy ice cubes when they get back from outside.
 
+### Visitors & Deliveries
+
+If anyone comes to the front door or you need to take a delivery, put the dogs in the den and shut the door. Otherwise they'll swarm around your feet and may try to get out.
+
 ### Personalities & Heads-Up
 
 - **Matilda** gets a little stressed during thunderstorms. Usually pretty minor — only becomes an issue if a storm is very close or loud. She can also get a bit cranky about people touching her backside — just a heads-up.
 - **Ernie** is still puppy enough that he chews on things — keep an eye on him. Watch for the tree and decorations that might have fallen on the floor.
+- If the dogs go under the bed, you'll probably have to bribe them out with Cheerios or ice cubes.
 - The plastic gates are used to close off the den and office — the dogs don't need to be in there. Use the other gate to close off the bedroom when you're not in it. The house is designed to have its doors open — that's why we use plastic gates for dog control rather than just shutting doors.
 
 ## Wi-Fi
@@ -141,6 +146,6 @@ The thermostat runs on a normal schedule (wake-up, daytime, evening, overnight).
 | **Dryer**                            | The sensor doesn't work great with small loads of white clothes. Use timed dry if needed.                                                                                      |
 | **Cooktop**                          | Please be careful using the cooktop to avoid scratches.                                                                                                                        |
 | **Microwave & Breville oven**        | Do not use the microwave and the Breville oven at the same time — it will likely trip the circuit breaker. The breaker box is in the **front left corner of the garage.**      |
-| **TV remotes**                       | **Living Room TV:** Use the Sony remote to turn it on; the Apple remote controls everything else. **Porch, Bedroom, and Den TVs:** The Apple remote handles everything.        |
+| **TV remotes**                       | **Living Room TV:** Use the Sony remote to turn it on; the Apple remote controls everything else. **Porch, Bedroom, and Den TVs:** The Apple remote handles everything. **Local channels:** Use the HDHomeRun app (the green square that says HD). |
 
 We hope you enjoy your stay — and we know Matilda, Daphne, and Ernie are in good hands. Thank you!

@@ -4,3 +4,4 @@ welcome-header
 welcome
 outside-potty
 porch-construction   # temporary: remove when the porch is done
+visitors

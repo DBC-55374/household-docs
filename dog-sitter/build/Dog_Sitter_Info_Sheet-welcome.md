@@ -28,3 +28,7 @@ There are people working in the porch.
 - Please check the fence gates when the workers leave to make sure they are **closed and latched**. Occasionally, they forget.
 - While we still have furniture and construction materials in the yard, it's best to **always have the dogs on leashes or lead lines** when you let them out.
 
+### Visitors & Deliveries
+
+If anyone comes to the front door or you need to take a delivery, put the dogs in the den and shut the door. Otherwise they'll swarm around your feet and may try to get out.
+

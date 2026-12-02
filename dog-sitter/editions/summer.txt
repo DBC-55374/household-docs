@@ -1,0 +1,21 @@
+# Summer edition. One section file per line, in print order (sections/<name>.md).
+# Lines starting with # are skipped; comment a line out to leave a section out.
+header
+vet
+contacts
+getting-in
+kennels
+feeding
+outside-potty
+ernies-walk
+personalities
+# return-date        # already on the binder cover
+wifi
+alexa
+mail
+thermostat
+# garbage            # recycling date is trip-specific; update before using
+lawn-service
+kitchen-snacks
+household-notes
+closing

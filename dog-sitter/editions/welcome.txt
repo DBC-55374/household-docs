@@ -1,0 +1,6 @@
+# Welcome one-pager: left out for the sitter's arrival.
+# Lines starting with # are skipped; comment a line out to leave a section out.
+welcome-header
+welcome
+outside-potty
+porch-construction   # temporary: remove when the porch is done

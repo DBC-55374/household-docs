@@ -82,6 +82,7 @@ When you head out, ask Alexa to play some background music for them:
 > - While we still have furniture and construction materials in the yard, it's best to **always have the dogs on leashes or lead lines** when you let them out.
 
 - **Door rules:** Dogs go out only through the **patio door** for potty breaks (except while the porch workers are there; see above). Dogs only go out the **main garage door** for walks. Dogs **never** go out the front door.
+- Please check to see the gates are latched.
 - The yard is fenced, but we're still working on keeping everyone from testing the fence line. Please put their collars on and attach the lines before letting them out — it also makes it easier to get them back inside if they're not feeling cooperative.
 - **Leashes:** Ernie gets the bigger collar on the green leash. Daphne and Matilda get the collars on the colorful leashes.
 - One at a time on a leash or lead line is easiest. You can do two or three if you're feeling adventuresome.
